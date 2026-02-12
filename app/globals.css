@@ -1,0 +1,222 @@
+@import "tailwindcss";
+
+@theme {
+  --color-background: oklch(100% 0 0);
+  --color-foreground: oklch(6% 0.01 222);
+
+  --color-primary: oklch(25% 0.15 142);
+  --color-primary-foreground: oklch(100% 0 0);
+
+  --color-card: oklch(100% 0 0);
+  --color-card-foreground: oklch(6% 0.01 222);
+
+  --color-border: oklch(91% 0.01 214);
+  --color-input: oklch(91% 0.01 214);
+  --color-ring: oklch(25% 0.15 142);
+
+  --radius: 1rem;
+
+  --font-family-serif: "Playfair Display", serif;
+  --font-family-sans: "Inter", sans-serif;
+}
+
+@layer base {
+  :root {
+    /* Fallback CSS variables for compatibility */
+    --background: 0 0% 100%;
+    --foreground: 222 47% 6%;
+    --primary: 142 70% 25%;
+    --primary-foreground: 0 0% 100%;
+    --card: 0 0% 100%;
+    --card-foreground: 222 47% 6%;
+    --border: 214.3 31.8% 91%;
+    --input: 214.3 31.8% 91%;
+    --ring: 142 70% 25%;
+    --font-serif: "Playfair Display", serif;
+    --font-sans: "Inter", sans-serif;
+  }
+}
+
+@layer base {
+  body {
+    background-color: hsl(var(--background));
+    color: hsl(var(--foreground));
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)' opacity='0.015'/%3E%3C/svg%3E");
+    font-family: var(--font-sans);
+
+    /* Selection styling */
+    ::selection {
+      background-color: hsl(var(--primary) / 0.1);
+      color: hsl(var(--primary-foreground));
+    }
+  }
+
+  h1,
+  h2,
+  h3 {
+    font-family: var(--font-serif);
+    letter-spacing: -0.02em;
+    font-weight: 900;
+  }
+}
+
+@layer utilities {
+  .glass-card {
+    background-color: hsl(var(--card) / 0.4);
+    backdrop-filter: blur(20px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    box-shadow: 0 10px 30px rgba(2, 6, 23, 0.06);
+  }
+
+  .unmask-reveal {
+    mask-image: linear-gradient(to right, black 50%, transparent 50%);
+    mask-size: 200% 100%;
+    mask-position: 100% 0;
+    animation: unmask 1.5s cubic-bezier(0.19, 1, 0.22, 1) forwards;
+  }
+
+  .animate-drift {
+    animation: drift 20s ease-in-out infinite;
+  }
+
+  .animate-fade-in {
+    opacity: 0;
+    animation: fadeIn 0.6s cubic-bezier(0.2, 0, 0, 1) forwards;
+  }
+
+  .animate-fade-in-up {
+    opacity: 0;
+    transform: translateY(20px);
+    animation: fadeInUp 0.6s cubic-bezier(0.2, 0, 0, 1) forwards;
+  }
+
+  .magnetic-reveal {
+    opacity: 0;
+    transform: translateY(15px);
+    animation: magneticReveal 0.8s cubic-bezier(0.2, 0, 0, 1) forwards;
+  }
+
+  .light-sweep {
+    position: relative;
+    overflow: hidden;
+  }
+
+  .light-sweep::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    transform: translateX(-100%);
+    background: linear-gradient(to right, transparent, rgba(255, 255, 255, 0.2), transparent);
+    transition: transform 1s;
+  }
+
+  .light-sweep:hover::after {
+    transform: translateX(100%);
+  }
+}
+
+@keyframes unmask {
+  to {
+    mask-position: 0 0;
+  }
+}
+
+@keyframes drift {
+  0% {
+    transform: translate(0, 0) scale(1);
+  }
+
+  33% {
+    transform: translate(30px, -20px) scale(1.1);
+  }
+
+  66% {
+    transform: translate(-20px, 40px) scale(0.9);
+  }
+
+  100% {
+    transform: translate(0, 0) scale(1);
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes magneticReveal {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes pulse-glow {
+
+  0%,
+  100% {
+    opacity: 0.5;
+    transform: scale(1);
+  }
+
+  50% {
+    opacity: 1;
+    transform: scale(1.2);
+  }
+}
+
+@keyframes beam-rotate {
+  from {
+    transform: rotate(0deg);
+  }
+
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes scroll-tip {
+  0% {
+    transform: translateY(-100%);
+  }
+
+  100% {
+    transform: translateY(100%);
+  }
+}
+
+.animate-pulse-glow {
+  animation: pulse-glow 2s ease-in-out infinite;
+}
+
+.animate-beam {
+  animation: beam-rotate 60s linear infinite;
+}
+
+.animate-scroll-tip {
+  animation: scroll-tip 2s infinite;
+}

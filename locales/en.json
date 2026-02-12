@@ -1,0 +1,541 @@
+{
+    "nav": {
+        "solutions": "Solutions",
+        "about": "About",
+        "pricing": "Pricing",
+        "blog": "Blog",
+        "contact": "Contact",
+        "systemsLive": "Systems Live",
+        "tryDemo": "Try Demo"
+    },
+    "hero": {
+        "badge": "Trusted by Ethiopian SACCOs",
+        "titlePart1": "Tired of Manual Records,",
+        "titlePart2": "Delays, and Audit Stress?",
+        "subtitle": "Securely manage your SACCO with our mobile app, direct bank integrations, and real-time audit tools. Replace paperwork with transparency and organized growth.",
+        "cta": "Request Private Demo",
+        "stats": {
+            "members": "Members Managed",
+            "portfolio": "Portfolio Value"
+        }
+    },
+    "about": {
+        "label": "Built for Ethiopia",
+        "titlePart1": "Built for",
+        "titlePart2": "Ethiopian",
+        "titlePart3": "Cooperatives",
+        "subtitle": "KoFinance is designed specifically for Ethiopian SACCOs, credit unions, and cooperatives.",
+        "paragraph1": "KoFinance provides the digital infrastructure needed to modernize member management, savings tracking, and loan processing for Ethiopian cooperatives. We bridge the gap between traditional cooperative values and modern financial technology.",
+        "years": "10+",
+        "yearsLabel": "Combined Experience",
+        "certified": "FCA Aligned",
+        "certifiedLabel": "Regulatory Standards",
+        "whyTitle": "Why KoFinance?",
+        "why1": "Member Management",
+        "why2": "Savings & Shares",
+        "why3": "Loan Processing",
+        "why4": "Audit Readiness",
+        "why5": "Financial Reports",
+        "why6": "Role-based Access",
+        "why7": "Digital Archiving",
+        "why8": "Local Support"
+    },
+    "features": {
+        "label": "Core Advantages",
+        "innovationTitle": "Continuous Innovation",
+        "innovationDesc": "We regularly update our platform with the latest financial technology to keep your SACCO ahead.",
+        "experienceTitle": "User Experience",
+        "experienceDesc": "Simple, intuitive interface designed for staff and members of all technical levels.",
+        "supportTitle": "24/7 Local Support",
+        "supportDesc": "Our dedicated Ethiopian support team is always ready to help you with any issues.",
+        "securityTitle": "Bank-Grade Security",
+        "securityDesc": "Your data is protected with state-of-the-art encryption and security protocols.",
+        "complianceTitle": "Regulatory Compliance",
+        "complianceDesc": "Automatically stay compliant with NBE and cooperative agency regulations.",
+        "bankingTitle": "Bank & Mobile Money",
+        "bankingDesc": "Direct integration with CBE, Telebirr, and Amole for seamless member payments.",
+        "appTitle": "Mobile Member App",
+        "appDesc": "Dedicated apps for members to track savings and apply for loans on the go."
+    },
+    "benefits": {
+        "label": "Why Choose KoFinance",
+        "titlePart1": "Built for",
+        "titlePart2": "Your Success",
+        "subtitle": "KoFinance combines powerful features with exceptional service to deliver a SACCO management solution that truly makes a difference.",
+        "uptime": "Uptime Guarantee",
+        "support": "Support Available",
+        "trustCount": "SACCOs Trust Us",
+        "efficiencyTitle": "Efficiency",
+        "efficiencyDesc": "Streamline your SACCO operations, reducing manual workloads and eliminating paperwork.",
+        "scalableTitle": "Scalable",
+        "scalableDesc": "Increase your transactions with software that grows with you, from 100 to 100k+ members.",
+        "pricingTitle": "Flexible Pricing",
+        "pricingDesc": "Pricing that factors your scale and requirements, ensuring affordability at every stage.",
+        "customTitle": "Customizations",
+        "customDesc": "Tailored solutions to address your unique needs and specific business requirements.",
+        "integrationTitle": "Integrations",
+        "integrationDesc": "Seamlessly integrated with Mobile Money (Telebirr, M-Pesa), banking APIs, and payment gateways.",
+        "userTitle": "User Friendly",
+        "userDesc": "Manage your SACCO with an intuitive, easy-to-learn interface designed for all skill levels.",
+        "accessTitle": "Accessibility",
+        "accessDesc": "Access the system from anywhere, anytime, as long as you have an internet connection.",
+        "commTitle": "Communication",
+        "commDesc": "Enhance communication with your members through SMS, email, and in-app notifications.",
+        "securityTitle": "Safe & Secure",
+        "securityDesc": "Protect sensitive data with bank-grade encryption and robust security measures.",
+        "onboardingTitle": "Quick Onboarding",
+        "onboardingDesc": "Set up your SACCO quickly using data import from Excel spreadsheets to KoFinance.",
+        "supportTitle": "24/7 Support",
+        "supportDesc": "Run your SACCO operations seamlessly with our dedicated, timely support team.",
+        "auditTitle": "Audit Trail",
+        "auditDesc": "Maintain transparency and accountability with detailed audit trails and compliance reports."
+    },
+    "solutions": {
+        "label": "Built for Cooperative Growth",
+        "memberTitle": "Member Management",
+        "memberDesc": "Maintain clean, searchable member records — contributions, shares, loans, and history in one place.",
+        "memberHighlight": "Essential",
+        "memberChallenge": "Many SACCOs manage members using paper files, notebooks, or disconnected spreadsheets. As membership grows:",
+        "memberChallengeItems": [
+            "Records get duplicated or lost",
+            "Staff struggle to answer simple questions",
+            "New officers depend on 'who remembers what'"
+        ],
+        "memberHowItHelps": [
+            "Personal details and membership status",
+            "Savings, shares, loans, and transaction history",
+            "Active and historical records in one place"
+        ],
+        "memberResult": [
+            "Staff find member information in seconds",
+            "Boards gain confidence in data accuracy",
+            "Members feel respected and well-served"
+        ],
+        "savingsTitle": "Savings & Shares Tracking",
+        "savingsDesc": "Track deposits accurately and transparently. Members know where their money stands.",
+        "savingsHighlight": "Transparent",
+        "savingsChallenge": "Manual savings and share tracking leads to:",
+        "savingsChallengeItems": [
+            "Calculation mistakes",
+            "Delayed updates",
+            "Disputes during withdrawals or audits"
+        ],
+        "savingsHowItHelps": [
+            "Every savings deposit and withdrawal",
+            "Share purchases and balances",
+            "Historical contribution trends"
+        ],
+        "savingsResult": [
+            "Accurate balances at any time",
+            "Faster service at the SACCO office",
+            "Fewer disputes and stronger trust"
+        ],
+        "loansTitle": "Loan Management",
+        "loansDesc": "From application to repayment: Faster approvals, clear balances, and better default tracking.",
+        "loansHighlight": "Efficient",
+        "loansChallenge": "Loan processing in many SACCOs is slow and risky:",
+        "loansChallengeItems": [
+            "Paper-based applications",
+            "Manual calculations",
+            "Limited visibility into repayments and defaults"
+        ],
+        "loansHowItHelps": [
+            "Digital loan applications",
+            "Automated repayment schedules",
+            "Real-time loan status and balances",
+            "Clear tracking of overdue and defaulted loans"
+        ],
+        "loansResult": [
+            "Faster loan approvals",
+            "Better risk control",
+            "Improved member satisfaction"
+        ],
+        "reportsTitle": "Reports & Compliance",
+        "reportsDesc": "Generate financial, member, and loan reports instantly — ready for boards, regulators, and auditors.",
+        "reportsHighlight": "Compliant",
+        "reportsChallenge": "Generating reports manually takes time and often results in:",
+        "reportsChallengeItems": [
+            "Late board meetings",
+            "Incomplete financial summaries",
+            "Stressful audit periods"
+        ],
+        "reportsHowItHelps": [
+            "Member growth reports",
+            "Savings and shares summaries",
+            "Loan performance and defaults tracking",
+            "Financial summaries instantly available"
+        ],
+        "reportsResult": [
+            "Confident board decisions",
+            "Faster audit preparation",
+            "Clear communication with regulators and unions"
+        ],
+        "securityTitle": "Security & Accountability",
+        "securityDesc": "Role-based access, clear audit trails, and reduced dependence on manual trust.",
+        "securityHighlight": "Secure",
+        "securityChallenge": "When systems rely on individuals, one person controls critical data, mistakes go unnoticed, and fraud becomes harder to detect.",
+        "securityChallengeItems": [
+            "Uncontrolled access to sensitive records",
+            "Difficulties in detecting deliberate or accidental changes",
+            "High institutional risk dependency"
+        ],
+        "securityHowItHelps": [
+            "Role-based access (staff see only what they should)",
+            "Comprehensive activity logs and audit trails",
+            "Controlled data changes with accountability"
+        ],
+        "securityResult": [
+            "Reduced internal risk",
+            "Higher confidence from boards and auditors",
+            "Long-term institutional stability"
+        ],
+        "unionTitle": "Multi-SACCO & Union",
+        "unionDesc": "Standardize data across primary SACCOs and provide consolidated reports for unions.",
+        "unionHighlight": "Global",
+        "unionChallenge": "For unions and growing SACCO networks, data often comes late, performance varies without visibility, and oversight becomes reactive.",
+        "unionChallengeItems": [
+            "Late reporting from primary SACCOs",
+            "Inconsistent data quality across the network",
+            "Lack of proactive oversight tools"
+        ],
+        "unionHowItHelps": [
+            "Standardizing data across primary SACCOs",
+            "Providing consolidated network reports",
+            "Improving communication and oversight workflows"
+        ],
+        "unionResult": [
+            "Better coordination across the union",
+            "Early detection of regional risks",
+            "Stronger data-driven union strategies"
+        ],
+        "digitalTitle": "Digital Readiness",
+        "digitalDesc": "Scalable architecture built for future expansion and modern member engagement.",
+        "digitalHighlight": "Future",
+        "digitalChallenge": "Members expect faster service and transparency, but most legacy systems aren't designed for digital growth.",
+        "digitalChallengeItems": [
+            "Inability to scale with member expectations",
+            "Data silos preventing future expansion",
+            "Limited digital engagement options"
+        ],
+        "digitalHowItHelps": [
+            "Structured data architecture for member access",
+            "Scalable cloud-ready infrastructure",
+            "Framework for future integrations and services"
+        ],
+        "digitalResult": [
+            "Moves SACCO from survival to strategy",
+            "Innovation without losing cooperative values",
+            "Readiness for the next decade of finance"
+        ],
+        "cta": "Request a Private Demo",
+        "learnMore": "Learn More",
+        "challengeTitle": "The Challenge",
+        "challengeSubtitle": "Why traditional methods fail at scale.",
+        "howItHelpsTitle": "How KoFinance Helps",
+        "howItHelpsSubtitle": "Digital infrastructure for the modern SACCO.",
+        "resultTitle": "The Result",
+        "resultSubtitle": "Measurable impact on governance and trust.",
+        "bottomTagline": "KoFinance is not just software. It is a foundation for organized growth, better governance, and long-term trust."
+    },
+    "comprehensive": {
+        "label": "Complete Solution",
+        "titlePart1": "Everything Your SACCO",
+        "titlePart2": "Needs",
+        "subtitle": "From member management to mobile money integration, KoFinance provides a comprehensive suite of tools to run your SACCO efficiently.",
+        "bottomText": "And many more features to discover...",
+        "cta": "Request a Demo",
+        "categories": {
+            "admin": "Administration & Setup",
+            "adminDesc": "Complete system configuration and user management",
+            "member": "Member Management",
+            "memberDesc": "End-to-end member lifecycle management",
+            "accounts": "Accounts Management",
+            "accountsDesc": "Multi-account handling and tracking",
+            "deposits": "Deposits & Savings",
+            "depositsDesc": "Flexible savings products and deposits",
+            "transactions": "Transactions",
+            "transactionsDesc": "Real-time transaction processing",
+            "loans": "Loan Products",
+            "loansDesc": "Customizable loan offerings",
+            "loanMgmt": "Loan Management",
+            "loanMgmtDesc": "Complete loan lifecycle management",
+            "shares": "Shares & Dividends",
+            "sharesDesc": "Equity and profit distribution",
+            "expenses": "Expenses & Bills",
+            "expensesDesc": "Expense tracking and bill payments",
+            "banking": "Banking & Reconciliation",
+            "bankingDesc": "Bank integration and reconciliation",
+            "mobile": "Digital & Mobile Money",
+            "mobileDesc": "Integrated with Telebirr, CBE Birr, and Amole",
+            "mobileApp": "Mobile Member App",
+            "mobileAppDesc": "Self-service app for savings, loans, and statements",
+            "bankIntegration": "Direct Bank Payments",
+            "bankIntegrationDesc": "Instant transfers and reconciliation with major Ethiopian banks",
+            "comm": "Communication",
+            "commDesc": "Multi-channel member engagement",
+            "reports": "Reports & Analytics",
+            "reportsDesc": "Comprehensive reporting suite",
+            "audit": "Audit Trail",
+            "auditDesc": "Complete transparency and accountability"
+        },
+        "features": {
+            "admin": [
+                "User roles & permissions",
+                "System settings",
+                "Branch management",
+                "Backup & restore"
+            ],
+            "member": [
+                "Member registration",
+                "KYC verification",
+                "Member profiles",
+                "Member statements"
+            ],
+            "accounts": [
+                "Multiple account types",
+                "Account opening",
+                "Account closure",
+                "Balance tracking"
+            ],
+            "deposits": [
+                "Fixed deposits",
+                "Recurring deposits",
+                "Voluntary savings",
+                "Interest calculation"
+            ],
+            "transactions": [
+                "Deposits",
+                "Withdrawals",
+                "Transfers",
+                "Transaction history"
+            ],
+            "loans": [
+                "Multiple loan types",
+                "Flexible terms",
+                "Interest rates",
+                "Collateral management"
+            ],
+            "loanMgmt": [
+                "Loan applications",
+                "Approvals workflow",
+                "Disbursement",
+                "Repayment tracking"
+            ],
+            "shares": [
+                "Share capital",
+                "Share transfers",
+                "Dividend calculation",
+                "Distribution"
+            ],
+            "expenses": [
+                "Expense categories",
+                "Bill payments",
+                "Vendor management",
+                "Expense reports"
+            ],
+            "banking": [
+                "Bank accounts",
+                "Reconciliation",
+                "Bank statements",
+                "Cash management"
+            ],
+            "mobileApp": [
+                "Check balances",
+                "Loan applications",
+                "Savings history",
+                "Instant notifications"
+            ],
+            "bankIntegration": [
+                "Bulk transfers",
+                "RTGS/EFT support",
+                "CBE/Coop integration",
+                "Real-time settlements"
+            ],
+            "mobile": [
+                "Telebirr Integration",
+                "CBE Birr Integration",
+                "Amole Support",
+                "Dynamic QR payments"
+            ],
+            "comm": [
+                "SMS notifications",
+                "Email alerts",
+                "Bulk messaging",
+                "Templates"
+            ],
+            "reports": [
+                "Financial reports",
+                "Member reports",
+                "Loan reports",
+                "Custom reports"
+            ],
+            "audit": [
+                "Activity logs",
+                "User actions",
+                "Transaction history",
+                "Compliance reports"
+            ]
+        }
+    },
+    "stats": {
+        "label": "Our Impact",
+        "titlePart1": "Trusted by",
+        "titlePart2": "Cooperatives",
+        "partnersValue": "500+",
+        "partnersLabel": "Active SACCOs",
+        "experienceValue": "8 Yrs",
+        "experienceLabel": "Sector Focus",
+        "transactionsValue": "1M+",
+        "transactionsLabel": "Trans. Monthly",
+        "amountValue": "2.4B",
+        "amountLabel": "ETB Managed"
+    },
+    "security": {
+        "label": "Technical Standards",
+        "titlePart1": "Security You Can",
+        "titlePart2": "Trust",
+        "subtitle": "We implement rigorous security standards to ensure your cooperative's data is always protected and compliant.",
+        "dataTitle": "Data Encryption",
+        "dataDesc": "All data is encrypted at rest and in transit using industry-standard protocols.",
+        "accessTitle": "Role Access",
+        "accessDesc": "Granular permissions ensure staff only see what they need for their specific roles.",
+        "auditTitle": "Live Audits",
+        "auditDesc": "Every action is logged in an immutable audit trail for full accountability."
+    },
+    "testimonials": {
+        "quote1": "KoFinance has completely transformed how we manage our member savings. The transparency is unlike anything we've seen before.",
+        "author1": "Abebe Kebede",
+        "role1": "Board Chairman, Unity SACCO",
+        "quote2": "The automatic loan processing saved our staff hours of manual work. Our audit this year was the smoothest in a decade.",
+        "author2": "Selamawit Tadesse",
+        "role2": "Manager, Hope Cooperative",
+        "quote3": "Finally, a system that understands the Ethiopian context and our specific reporting requirements.",
+        "author3": "Mulugeta Bekele",
+        "role3": "Operations Head, Federal Union"
+    },
+    "cta": {
+        "label": "Get Started Today",
+        "title": "Ready to Transform Your SACCO?",
+        "subtitle": "Join hundreds of Ethiopian cooperatives already using KoFinance to streamline their operations and serve their members better.",
+        "demo": "Try Demo",
+        "support": "Call Support"
+    },
+    "callback": {
+        "label": "Get Started Today",
+        "titlePart1": "Request a",
+        "titlePart2": "Demo",
+        "subtitle": "Let us understand your needs and show you how KoFinance can transform your SACCO operations. Our team will reach out within 24 hours.",
+        "benefits": [
+            "Free personalized demo",
+            "60-day trial period",
+            "No credit card required",
+            "Dedicated onboarding support"
+        ],
+        "direct": "Or reach us directly",
+        "form": {
+            "nameLabel": "Your Name *",
+            "namePlaceholder": "John Doe",
+            "emailLabel": "Your Email *",
+            "emailPlaceholder": "john@example.com",
+            "phoneLabel": "Phone Number *",
+            "phonePlaceholder": "+251 911 123 456",
+            "companyLabel": "SACCO / Cooperative Name *",
+            "companyPlaceholder": "Your SACCO Name",
+            "productLabel": "Product Interested In *",
+            "productPlaceholder": "Select a product",
+            "memberLabel": "Number of Members *",
+            "memberPlaceholder": "Select member range",
+            "messageLabel": "Your Message",
+            "messagePlaceholder": "Tell us about your needs...",
+            "submit": "Book Your Demo",
+            "success": "Thank you! We'll get back to you soon."
+        },
+        "products": [
+            "Core SACCO System",
+            "Digital Savings & Loans",
+            "Member Portal",
+            "Custom Cooperative Solution"
+        ],
+        "tiers": [
+            "0 - 1,000 Members",
+            "1,000 - 2,500 Members",
+            "2,500 - 7,500 Members",
+            "7,500 - 25,000 Members",
+            "25,000 - 70,000 Members",
+            "70,000 - 150,000 Members",
+            "Over 150,000 Members"
+        ]
+    },
+    "contact": {
+        "label": "Get in Touch",
+        "title": "Contact Our Team",
+        "intro": "Have questions? Our Ethiopian support team is here to help you every step of the way.",
+        "office": "Head Office",
+        "officeValue": "Addis Ababa, Ethiopia",
+        "address": "Bole Road, Mega Building",
+        "email": "Email Address",
+        "emailValue": "info@kofinance.com",
+        "phone": "Phone Number",
+        "phoneValue": "+251 911 123 456",
+        "formTitle": "Send us a Message",
+        "firstName": "First Name",
+        "lastName": "Last Name",
+        "saccoName": "SACCO Name",
+        "message": "Message",
+        "send": "Send Message"
+    },
+    "footer": {
+        "tagline": "Modern SACCO management for Ethiopian cooperatives",
+        "description": "The definitive digital standard for cooperative financial infrastructure in Ethiopia and across East Africa.",
+        "rights": "All rights reserved.",
+        "links": "Quick Links",
+        "connect": "Connect With Us",
+        "join": "Join Our Ecosystem",
+        "heritage": "Ethiopia's Financial Heritage, Digitized.",
+        "newsletter": "Stay updated with the latest in SACCO innovation.",
+        "solutions": "Solutions",
+        "about": "About Us",
+        "pricing": "Pricing",
+        "security": "Security",
+        "caseStudies": "Case Studies",
+        "emailPlaceholder": "Your email..."
+    },
+    "pricing": {
+        "label": "Investment",
+        "titlePart1": "Simple, Predictable",
+        "titlePart2": "Pricing",
+        "subtitle": "Choose a plan that fits your SACCO. No hidden fees.",
+        "currency": "ETB",
+        "starter": "Starter",
+        "growth": "Growth",
+        "enterprise": "Enterprise",
+        "priceMonthly": "/mo",
+        "customPrice": "Custom",
+        "cta": "Get a demo",
+        "recommended": "Recommended for Growth",
+        "starterBullets": [
+            "Member management",
+            "Basic reporting",
+            "Email support"
+        ],
+        "growthBullets": [
+            "Everything in Starter",
+            "Loans & savings Tracking",
+            "Direct Bank Integration",
+            "Priority support"
+        ],
+        "enterpriseBullets": [
+            "Mobile Member App",
+            "SLA & onboarding",
+            "Custom integrations",
+            "Dedicated support"
+        ]
+    },
+    "blog": {
+        "label": "Knowledge Hub",
+        "titlePart1": "Latest from our",
+        "titlePart2": "Blog",
+        "cta": "Explore All Insights",
+        "readInsights": "Read Insights"
+    }
+}
